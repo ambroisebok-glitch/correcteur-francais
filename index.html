@@ -12,31 +12,34 @@
 <meta property="og:url" content="https://ambroisebok-glitch.github.io/correcteur-francais/">
 <meta name="google-site-verification" content="_Y827_Cqqjo2cKrp8eCoAPEYhAx0gKl1_OpVDs4EglU" />
 <style>
-:root{--bg:#f7f8fa;--fg:#1d2433;--muted:#5b6578;--card:#fff;--line:#dde1e8;--accent:#1f4fd8}
-@media (prefers-color-scheme:dark){:root{--bg:#14181f;--fg:#e8ebf1;--muted:#9aa4b5;--card:#1c222c;--line:#2d3542;--accent:#7ea2ff}}
+:root{--bg:#f6f7f9;--fg:#1b2130;--muted:#5d6678;--card:#fff;--line:#e1e5ec;--accent:#1f4fd8}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e9ecf2;--muted:#9aa4b5;--card:#1b212b;--line:#2c3441;--accent:#7ea2ff}}
 *{box-sizing:border-box}
-body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--bg);color:var(--fg);line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:4rem 1.25rem}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:0 0 1rem}
-p.lead{color:var(--muted);font-size:1.15rem;margin:0 0 2.5rem;max-width:56ch}
-ul{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
-a.atelier{display:block;padding:1.25rem 1.5rem;background:var(--card);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit}
-a.atelier:hover,a.atelier:focus-visible{border-color:var(--accent);outline:none}
-a.atelier strong{display:block;font-size:1.25rem;color:var(--accent)}
-a.atelier span{color:var(--muted)}
-footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:clamp(2.5rem,8vw,5rem) 1.25rem 2rem}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 .75rem}
+.lead{color:var(--muted);font-size:1.1rem;margin:0 0 2.5rem;max-width:52ch}
+.grid{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.atelier{display:flex;flex-direction:column;gap:.35rem;height:100%;padding:1.4rem;background:var(--card);border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none;transition:border-color .15s}
+.atelier:hover,.atelier:focus-visible{border-color:var(--accent);outline:none}
+.atelier:focus-visible{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 30%,transparent)}
+.lang{font-size:.85rem;font-weight:600;color:var(--accent)}
+.atelier strong{font-size:1.2rem}
+.atelier span.desc{color:var(--muted);font-size:.95rem}
+footer{padding:1.5rem 1.25rem;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
 <main>
   <h1>Corrigez vos textes en trois langues</h1>
-  <p class="lead">Collez votre texte, obtenez les corrections et un score de qualité. Choisissez l'atelier qui correspond à votre langue.</p>
-  <ul>
-    <li><a class="atelier" href="atelier-francais.html" hreflang="fr"><strong>Atelier de français</strong><span>Orthographe, grammaire et ponctuation.</span></a></li>
-    <li><a class="atelier" href="atelier-anglais.html" hreflang="en"><strong>Atelier d'anglais</strong><span>Corrigez vos textes en anglais.</span></a></li>
-    <li><a class="atelier" href="atelier-allemand.html" hreflang="de"><strong>Atelier d'allemand</strong><span>Corrigez vos textes en allemand.</span></a></li>
+  <p class="lead">Collez votre texte, obtenez les corrections et un score de qualité.</p>
+  <ul class="grid">
+    <li><a class="atelier" href="atelier-francais.html" hreflang="fr"><span class="lang">Français</span><strong>Atelier de français</strong><span class="desc">Orthographe, grammaire et ponctuation.</span></a></li>
+    <li><a class="atelier" href="atelier-anglais.html" hreflang="en"><span class="lang">English</span><strong>Atelier d'anglais</strong><span class="desc">Corrigez vos textes en anglais.</span></a></li>
+    <li><a class="atelier" href="atelier-allemand.html" hreflang="de"><span class="lang">Deutsch</span><strong>Atelier d'allemand</strong><span class="desc">Corrigez vos textes en allemand.</span></a></li>
   </ul>
-  <footer>Créé par Ambroise Bok.</footer>
 </main>
+<footer>Créé par Ambroise BOKOUMBO</footer>
 </body>
 </html>
