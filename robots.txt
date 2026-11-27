@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ambroisebok-glitch.github.io/correcteur-francais/sitemap.xml
