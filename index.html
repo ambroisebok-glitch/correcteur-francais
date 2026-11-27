@@ -27,6 +27,11 @@ h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.15;letter-spacing:-.02em;m
 .lang{font-size:.85rem;font-weight:600;color:var(--accent)}
 .atelier strong{font-size:1.2rem}
 .atelier span.desc{color:var(--muted);font-size:.95rem}
+a.cta{display:inline-block;margin:0 0 2.5rem;padding:.85rem 1.6rem;background:var(--accent);color:#fff;font-weight:600;border-radius:10px;text-decoration:none}
+@media (prefers-color-scheme:dark){a.cta{color:#0d1220}}
+a.cta:hover,a.cta:focus-visible{opacity:.9;outline:none}
+a.cta:focus-visible{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 35%,transparent)}
+.lead{margin-bottom:1.5rem}
 footer{padding:1.5rem 1.25rem;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -34,6 +39,7 @@ footer{padding:1.5rem 1.25rem;text-align:center;color:var(--muted);font-size:.9r
 <main>
   <h1>Corrigez vos textes en trois langues</h1>
   <p class="lead">Collez votre texte, obtenez les corrections et un score de qualité.</p>
+  <a class="cta" href="https://correcteur-langue.streamlit.app/">Ouvrir l'application</a>
   <ul class="grid">
     <li><a class="atelier" href="atelier-francais.html" hreflang="fr"><span class="lang">Français</span><strong>Atelier de français</strong><span class="desc">Orthographe, grammaire et ponctuation.</span></a></li>
     <li><a class="atelier" href="atelier-anglais.html" hreflang="en"><span class="lang">English</span><strong>Atelier d'anglais</strong><span class="desc">Corrigez vos textes en anglais.</span></a></li>
